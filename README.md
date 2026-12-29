@@ -16,7 +16,7 @@ Ports of the **Blood** theme (by [lucasbsartor](https://github.com/lucasbsartor)
 cp themes/blood.json themes/blood-light.json ~/.pi/agent/themes/
 ```
 
-Or install as a pi package: `pi install git:github.com/Naab2k3/pi-theme-blood`.
+Or install as a pi package: `pi install git:github.com/duyban23/pi-theme-blood`.
 
 `~/.pi/agent/settings.json`:
 
