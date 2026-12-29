@@ -1,0 +1,11 @@
+{
+  "name": "pi-theme-blood",
+  "version": "1.0.0",
+  "description": "Blood — near-black, bone white and one red. A pi port of lucasbsartor's Blood theme.",
+  "author": "duyban23",
+  "license": "MIT",
+  "keywords": ["pi-package", "pi-theme", "theme", "blood"],
+  "pi": {
+    "themes": ["./themes/*.json"]
+  }
+}
