@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>name</key><string>Blood</string>
+  <key>settings</key>
+  <array>
+    <dict><key>settings</key><dict><key>foreground</key><string>#DEDEDE</string></dict></dict>
+    <dict>
+      <key>scope</key><string>codex.accent</string>
+      <key>settings</key><dict><key>foreground</key><string>#E62A45</string></dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>comment, punctuation.definition.comment</string>
+      <key>settings</key><dict>
+        <key>foreground</key><string>#827D77</string>
+        <key>fontStyle</key><string>italic</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>string, punctuation.definition.string</string>
+      <key>settings</key><dict><key>foreground</key><string>#D1BC8C</string></dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>keyword, storage, markup.heading</string>
+      <key>settings</key><dict><key>foreground</key><string>#F23652</string></dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>support.type, support.class, support.variable, entity.name.type, entity.name.namespace</string>
+      <key>settings</key><dict><key>foreground</key><string>#A8A195</string></dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>entity.name.function, support.function</string>
+      <key>settings</key><dict><key>foreground</key><string>#FFFFFF</string></dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>constant, constant.numeric, constant.language, variable.other.constant</string>
+      <key>settings</key><dict><key>foreground</key><string>#D1BC8C</string></dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>variable, variable.parameter</string>
+      <key>settings</key><dict><key>foreground</key><string>#DEDEDE</string></dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>punctuation, keyword.operator</string>
+      <key>settings</key><dict><key>foreground</key><string>#8A8580</string></dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>markup.bold</string>
+      <key>settings</key><dict>
+        <key>foreground</key><string>#FFFFFF</string>
+        <key>fontStyle</key><string>bold</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>markup.italic</string>
+      <key>settings</key><dict>
+        <key>foreground</key><string>#E8D9B0</string>
+        <key>fontStyle</key><string>italic</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>markup.underline.link</string>
+      <key>settings</key><dict><key>foreground</key><string>#FF6A7F</string></dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>markup.inserted</string>
+      <key>settings</key><dict>
+        <key>foreground</key><string>#8FAE7C</string>
+        <key>background</key><string>#16201A</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>scope</key><string>markup.deleted</string>
+      <key>settings</key><dict>
+        <key>foreground</key><string>#FF6A7F</string>
+        <key>background</key><string>#261416</string>
+      </dict>
+    </dict>
+  </array>
+</dict>
+</plist>
